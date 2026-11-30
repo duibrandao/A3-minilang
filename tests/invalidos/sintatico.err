@@ -1,0 +1,4 @@
+[sintático] linha 3, coluna 7: expressão esperada, encontrado ';'
+[sintático] linha 4, coluna 12: esperado ')', encontrado ';'
+[sintático] linha 6, coluna 3: esperado ';', encontrado 'se'
+[sintático] linha 6, coluna 6: esperado '(', encontrado 'x'

@@ -1,0 +1,3 @@
+[léxico] linha 3, coluna 9: caractere inválido '@'
+[léxico] linha 4, coluna 7: token inválido '12abc' (número seguido de letras)
+[léxico] linha 5, coluna 9: '!' sozinho é inválido (use '!=' ou 'não')

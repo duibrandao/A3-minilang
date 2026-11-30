@@ -1,0 +1,12 @@
+[semântico] linha 3, coluna 7: variável 'x' já declarada (linha 2, coluna 7)
+[semântico] linha 6, coluna 3: variável 'y' não declarada
+[semântico] linha 7, coluna 3: incompatibilidade de tipo: não é possível atribuir booleano a 'x' (inteiro)
+[semântico] linha 8, coluna 3: incompatibilidade de tipo: não é possível atribuir real a 'x' (inteiro)
+[semântico] linha 9, coluna 10: operador '+' exige operandos numéricos, recebeu inteiro e booleano
+[semântico] linha 10, coluna 7: condição deve ser booleana, mas é inteiro
+[semântico] linha 11, coluna 13: condição deve ser booleana, mas é inteiro
+[semântico] linha 12, coluna 8: operador 'não' exige operando booleano, recebeu inteiro
+[semântico] linha 13, coluna 11: operador '%' exige operandos inteiros, recebeu real e inteiro
+[semântico] linha 14, coluna 8: 'leia' em variável não declarada 'z'
+[semântico] linha 15, coluna 8: 'leia' não suporta variável booleana 'ok'
+[semântico] linha 16, coluna 11: variável 'w' não declarada
