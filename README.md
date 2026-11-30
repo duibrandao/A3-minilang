@@ -17,16 +17,16 @@ Abra o terminal na pasta do projeto e rode:
 
 ```
 # Rodar um código normalmente
-python main.py tests/validos/real.ml
+py main.py tests/validos/real.ml
 
 # Ver os detalhes internos (tabela de símbolos e as árvores AST)
-python main.py tests/validos/real.ml --ast
+py main.py tests/validos/real.ml --ast
 
 # Rodar sem a otimização de constant folding
-python main.py tests/validos/real.ml --sem-otimizar
+py main.py tests/validos/real.ml --sem-otimizar
 
 # Rodar os testes que criei para validar o código
-python tests/run_tests.py
+py tests/run_tests.py
 ```
 
 Para rodar outro programa, troque o caminho pelo arquivo `.ml` desejado (exemplos em `tests/validos/` e `tests/invalidos/`).
